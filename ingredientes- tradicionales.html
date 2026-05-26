@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora los ingredientes sagrados de la cocina mexicana: el maíz milenario, el chile y el frijol, pilares de la identidad gastronómica.">
+    <title>Ingredientes Sagrados - México</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="tituloPagina">Tesoros de la Tierra</h1>
+    </header>
+
+    <nav class="barra-superior" aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li class="menu-item" id="item-menu-principal">
+                <a href="#" id="btn-menu-texto">Menú &#9662;</a>
+                <ul class="submenu" id="submenu-principal">
+                    <li><a href="platos-tradicionales.html" id="link-platos">Platos Tradicionales</a></li>
+                    <li><a href="ingredientes-tradicionales.html" id="link-ingredientes">Ingredientes Tradicionales</a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="idiomas-borde">
+            <button onclick="cambiarIdioma('es')" aria-label="Cambiar idioma a Español">ES</button>
+            <button onclick="cambiarIdioma('en')" aria-label="Switch to English">EN</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contenedor-ingredientes">
+            <article class="tarjeta-ingrediente">
+                <img src="imagenes/maiz.png" alt="Primer plano de mazorcas de maíz criollo mexicano de diversos colores." width="600" height="400" loading="lazy">
+                <div class="contenido-card">
+                    <h2 id="i1">El Maíz: Corazón de la Vida</h2>
+                    <p id="d1">El maíz no es solo un ingrediente, es el eje central de la cosmovisión mexicana. Desde hace más de 7,000 años, ha sido la base de la alimentación, permitiendo el desarrollo de grandes civilizaciones.</p>
+                </div>
+            </article>
+
+            <article class="tarjeta-ingrediente">
+                <img src="imagenes/chiles.jpg" alt="Variedad de chiles secos y frescos en exhibición." width="600" height="400" loading="lazy">
+                <div class="contenido-card">
+                    <h2 id="i2">El Chile: Identidad y Panteón de Sabores</h2>
+                    <p id="d2">Más allá del picante, el chile es el alma de la cocina mexicana. Existen más de 60 variedades en el país, cada una con notas únicas que definen la identidad de los platos más complejos.</p>
+                </div>
+            </article>
+
+            <article class="tarjeta-ingrediente">
+                <img src="imagenes/frijol.jpg" alt="Cuencos de barro con diferentes tipos de frijoles." width="600" height="400" loading="lazy">
+                <div class="contenido-card">
+                    <h2 id="i3">El Frijol: Pilar Nutricional</h2>
+                    <p id="d3">El compañero inseparable del maíz. Cultivado desde tiempos prehispánicos, representa la sencillez y la abundancia de la cocina casera, uniendo todas las mesas mexicanas.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Universidad Nacional Abierta y a Distancia (UNAD) - Estudiante: Leidy Maria Fuya Fuya</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
